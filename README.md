@@ -1,0 +1,2 @@
+# Transform-Hiring-with-smart-Recruitment-and-Performance-tracking-to-build-high-performing-Teams.
+Hiring is easy, but building high-performing teams requires structure and visibility. Growth System connects smart recruitment with real-time performance tracking using ERP and AI. From role clarity to measurable KPIs, we help businesses hire right, track performance from day one, and build teams that drive consistent growth.
